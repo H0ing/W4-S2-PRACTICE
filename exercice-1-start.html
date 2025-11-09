@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+
+      body{
+        margin: 0;
+        padding: 0 10em;
+        background: pink;
+        display: flex;
+        justify-content: center;
+  
+      }
+  
+      .container {
+        height: 100vh;
+        background: greenyellow;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        row-gap: 1em;
+      }
+
+      header,
+      footer {
+        background: grey;
+        height: 100px; /* Fixed height for header and footer */
+        flex-shrink: 0; /* Prevent shrinking */
+      }
+
+      main {
+        background: grey;
+        flex: 1; /* Take remaining space */
+        overflow: auto; /* Handle overflow content */
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      
+        <header>Header</header>
+        <main>Main</main>
+        <footer>Footer</footer>
+      
+    </div>
+  </body>
+</html>
